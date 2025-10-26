@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sort Array Example</title>
+</head>
+<body>
+  <h1>Sort Array Example</h1>
+  <p>Open the browser console to see the original and sorted arrays.</p>
+
+  <script>
+    // Function to sort an array in ascending order
+    function sortArray(arr) {
+      // Create a copy to avoid modifying the original array
+      const sorted = [...arr];
+
+      // Sort numerically
+      sorted.sort((a, b) => a - b);
+
+      return sorted;
+    }
+
+    // Hard-coded array
+    const numbers = [10, 5, 7, 3, 9];
+
+    // Print the original array
+    console.log("Original Array:", numbers);
+
+    // Call the function to get sorted array
+    const sortedNumbers = sortArray(numbers);
+
+    // Print the sorted array
+    console.log("Sorted Array:", sortedNumbers);
+  </script>
+</body>
+</html>
